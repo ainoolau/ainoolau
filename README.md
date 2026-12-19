@@ -1,71 +1,127 @@
-<div align="center">
-  <h1 style="color:#FF4777; font-weight:700;">
-    👾 Hello world, I'm Hazel 👾
-  </h1>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Hazel Bernardo — AI & Backend Engineer" src="./assets/hero-dark.svg" width="100%" />
+  </picture>
+</p>
 
-  <p style="color:#E5D4CB; font-size:14px; max-width:600px;">
-    Backend dev in progress • Passionate about APIs, data and learning new technologies.
-  </p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
+    <img alt="About Hazel — git log" src="./assets/about-dark.svg" width="100%" />
+  </picture>
+</p>
 
-    <hr style="border-color:#36434A; margin: 20px auto; width: 80%;">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+    <img alt="Tech Stack" src="./assets/stack-dark.svg" width="100%" />
+  </picture>
+</p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img alt="GitHub Stats and Languages" src="./assets/stats-dark.svg" width="100%" />
+  </picture>
+</p>
 
-    <h2 style="color:#E5D4CB; padding-bottom: 8px; max-width: 900px; margin: 20px auto 10px auto;">
-    🌐 SOCIALS
-  </h2>
-  <div style="max-width:900px; margin: 0 auto; padding: 10px 0 20px 0;">
-    [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ainoolau)
-    [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ainoolaudev)
-    [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:laurinha.pbernardo@gmail.com)
-  </div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/streak-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/streak-light.svg" />
+    <img alt="Contribution Activity Streak" src="./assets/streak-dark.svg" width="100%" />
+  </picture>
+</p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects-header-light.svg" />
+    <img alt="Featured Projects" src="./assets/projects-header-dark.svg" width="100%" />
+  </picture>
+</p>
 
-    <h2 style="color:#E5D4CB; padding-bottom: 8px; max-width: 900px; margin: 20px auto 10px auto;">
-    💻 TECH STACK
-  </h2>
+<p align="center">
+  <a href="https://github.com/ainoolau/Vezo">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-vezo-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/proj-vezo-light.svg" />
+      <img alt="Vezo" src="./assets/proj-vezo-dark.svg" width="49.2%" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://github.com/sarahgleice/Sonatlas_nasa">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-sonatlas-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/proj-sonatlas-light.svg" />
+      <img alt="Sonatlas NASA" src="./assets/proj-sonatlas-dark.svg" width="49.2%" />
+    </picture>
+  </a>
+</p>
 
-  <div style="max-width:900px; margin: 0 auto; padding: 10px 0 20px 0;">
-    ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white)
-    ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white)
-    ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white)
-    ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white)
-    ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54)
-    ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=plastic&logo=spring&logoColor=white)
-  </div>
+<p align="center">
+  <a href="https://github.com/ainoolau/mana-e-dados">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-mana-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/proj-mana-light.svg" />
+      <img alt="Mana &amp; Dados" src="./assets/proj-mana-dark.svg" width="49.2%" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://github.com/ainoolau/The-Big-Bug-Theory">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-bigbug-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/proj-bigbug-light.svg" />
+      <img alt="The Big Bug Theory" src="./assets/proj-bigbug-dark.svg" width="49.2%" />
+    </picture>
+  </a>
+</p>
 
+<p align="center">
+  <a href="https://github.com/giulio121/Projeto-fake-news">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-fakenews-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/proj-fakenews-light.svg" />
+      <img alt="Projeto Fake News" src="./assets/proj-fakenews-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
 
-    <h2 style="color:#E5D4CB; padding-bottom: 8px; max-width: 900px; margin: 20px auto 10px auto;">
-    👤 ABOUT ME
-  </h2>
-  <div align="left" style="max-width:900px; margin: 0 auto; padding: 10px 0 20px 0;">
-    
-    <h4 style="color:#FF4777; margin-top:0;">
-      🎓 Education & Focus
-    </h4>
-    <ul style="color:#E5D4CB; font-size:14px; list-style-type: '✔️ '; padding-left: 20px;">
-      <li>Technical certification in **Internet Development**.</li>
-      <li>Currently pursuing a degree in **Systems Analysis and Development**.</li>
-      <li>Specialized in **Backend Development** using Spring Boot and APIs.</li>
-      <li>Currently learning and exploring **Microservices Architecture** and **Data** technologies.</li>
-    </ul>
+<p align="center">
+  <a href="https://github.com/ainoolau">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/social-github-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/social-github-light.svg" />
+      <img alt="GitHub" src="./assets/social-github-dark.svg" width="32.2%" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://linkedin.com/in/ainoolaudev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/social-linkedin-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/social-linkedin-light.svg" />
+      <img alt="LinkedIn" src="./assets/social-linkedin-dark.svg" width="32.2%" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="mailto:hazeldp.dev@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/social-email-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/social-email-light.svg" />
+      <img alt="Email" src="./assets/social-email-dark.svg" width="32.2%" />
+    </picture>
+  </a>
+</p>
 
-    <br>
-    
-    <h4 style="color:#FF4777; margin-top:0;">
-      ⚡ Fun Fact / Lore
-    </h4>
-    <p style="color:#E5D4CB; font-size:14px;">
-      I was a <strong>professional League of Legends player</strong> during the Ignis Cup era! I also <strong>surf</strong> in my free time and love expressing my creativity through <strong>drawing</strong> and <strong>painting</strong>.
-    </p>
-  </div>
-
-
-    <h2 style="color:#E5D4CB; padding-bottom: 8px; max-width: 900px; margin: 20px auto 10px auto;">
-    📊 GITHUB STATS
-  </h2>
-
-  <img src="https://github-readme-stats.vercel.app/api?username=ainoolau&theme=neon&hide_border=false&include_all_commits=false&count_private=false" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ainoolau&theme=neon&hide_border=false&include_all_commits=false&count_private=false&layout=compact" />
-
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img alt="git push origin main" src="./assets/footer-dark.svg" width="100%" />
+  </picture>
+</p>

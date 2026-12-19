@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="260" viewBox="0 0 860 260" fill="none">
+  <defs>
+    <filter id="neon" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.6" result="blur"/>
+      <feFlood flood-color="#E62E63" flood-opacity="0.22" result="color"/>
+      <feComposite in="color" in2="blur" operator="in" result="glow"/>
+      <feMerge>
+        <feMergeNode in="glow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="pinkGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF4777"/>
+      <stop offset="100%" stop-color="#E62E63"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .head-dot { animation: headPulse 2.8s ease-in-out infinite; }
+    @keyframes headPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.55; }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="859" height="259" rx="12" fill="#faf7f5" stroke="#dfd2cb"/>
+  <rect x="24" y="20" width="9" height="9" rx="2" fill="#E62E63" filter="url(#neon)"/>
+  <text x="41" y="29" class="mono" font-size="13" font-weight="700" fill="#1e272c">about</text>
+  <text x="94" y="29" class="mono" font-size="11.5" fill="#667680">git log --graph --oneline</text>
+  <line x1="24" y1="42" x2="836" y2="42" stroke="#dfd2cb" stroke-opacity="0.7"/>
+  <line x1="34" y1="62" x2="34" y2="217" stroke="#F5B8C8" stroke-width="2"/>  <g>
+    <circle cx="34" cy="62" r="4.5" fill="#E62E63" stroke="#E62E63" stroke-width="2" filter="url(#neon)" class="head-dot"/>
+    <text x="52" y="66" class="mono" font-size="11.5" fill="#FF4777">a1f2026</text>
+    <rect x="114" y="54" width="96" height="17" rx="4" fill="#fde8ee" stroke="#E62E63" stroke-opacity="0.55"/><text x="121" y="66" class="mono" font-size="10.2" fill="#E62E63">HEAD -&gt; main</text>
+    <text x="219" y="66" class="sans" font-size="12.5"><tspan font-weight="600" fill="#1e272c">AI Resident @ Eldorado &amp; UnB (Softex)</tspan><tspan fill="#667680"> — RAG, multi-agent &amp; deep learning</tspan></text>
+  </g>  <g>
+    <circle cx="34" cy="93" r="4.5" fill="#faf7f5" stroke="#E62E63" stroke-width="2"/>
+    <text x="52" y="97" class="mono" font-size="11.5" fill="#E62E63">9c8e401</text>
+    <rect x="114" y="85" width="55" height="17" rx="4" fill="#fde8ee" stroke="#E62E63" stroke-opacity="0.55"/><text x="121" y="97" class="mono" font-size="10.2" fill="#E62E63">winner</text>
+    <text x="178" y="97" class="sans" font-size="12.5"><tspan font-weight="600" fill="#1e272c">NASA Space Apps Challenge</tspan><tspan fill="#667680"> — Sonatlas NASA (Earth science sonification)</tspan></text>
+  </g>  <g>
+    <circle cx="34" cy="124" r="4.5" fill="#faf7f5" stroke="#C41E50" stroke-width="2"/>
+    <text x="52" y="128" class="mono" font-size="11.5" fill="#E62E63">7b3d119</text>
+    
+    <text x="114" y="128" class="sans" font-size="12.5"><tspan font-weight="600" fill="#1e272c">Ex-Resident Full-stack &amp; Data</tspan><tspan fill="#667680"> — Instituto Eldorado / Apple Dev Academy</tspan></text>
+  </g>  <g>
+    <circle cx="34" cy="155" r="4.5" fill="#faf7f5" stroke="#C41E50" stroke-width="2"/>
+    <text x="52" y="159" class="mono" font-size="11.5" fill="#E62E63">5e4a820</text>
+    <rect x="114" y="147" width="48" height="17" rx="4" fill="#fde8ee" stroke="#E62E63" stroke-opacity="0.55"/><text x="121" y="159" class="mono" font-size="10.2" fill="#E62E63">award</text>
+    <text x="172" y="159" class="sans" font-size="12.5"><tspan font-weight="600" fill="#1e272c">PBL RBS Awardee</tspan><tspan fill="#667680"> — Java 21 &amp; Spring Boot track @ Instituto Caldeira</tspan></text>
+  </g>  <g>
+    <circle cx="34" cy="186" r="4.5" fill="#faf7f5" stroke="#C41E50" stroke-width="2"/>
+    <text x="52" y="190" class="mono" font-size="11.5" fill="#E62E63">3d9c027</text>
+    
+    <text x="114" y="190" class="sans" font-size="12.5"><tspan font-weight="600" fill="#1e272c">Systems Analysis &amp; Development @ Unisinos (2027)</tspan><tspan fill="#667680"> — Java, Python &amp; SQL</tspan></text>
+  </g>  <g>
+    <circle cx="34" cy="217" r="4.5" fill="#faf7f5" stroke="#C41E50" stroke-width="2"/>
+    <text x="52" y="221" class="mono" font-size="11.5" fill="#E62E63">001init</text>
+    
+    <text x="114" y="221" class="sans" font-size="12.5"><tspan font-weight="600" fill="#1e272c">Off-duty:</tspan><tspan fill="#667680"> Spec-Driven Development (SDD), TFT &amp; modded Minecraft</tspan></text>
+  </g>
+</svg>
